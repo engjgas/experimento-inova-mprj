@@ -1,0 +1,32 @@
+{
+  "hypothesis": "Uma abordagem de recuperação direcionada recupera pelo menos 90% dos documentos relevantes nos 10% mais bem classificados, com evidência rastreável.",
+  "dataset": {
+    "documents": 240,
+    "relevant": 10,
+    "synthetic": true
+  },
+  "query": "contrato emergencial de transporte escolar acima de R$ 500 mil sem comprovação da execução do serviço",
+  "keyword_baseline": {
+    "top_k": 24.0,
+    "recall_at_k": 0.9,
+    "precision_at_k": 0.375,
+    "mrr": 1.0,
+    "ndcg_at_k": 0.9251,
+    "true_positives": 9.0
+  },
+  "hybrid": {
+    "top_k": 24.0,
+    "recall_at_k": 0.9,
+    "precision_at_k": 0.375,
+    "mrr": 1.0,
+    "ndcg_at_k": 0.9121,
+    "true_positives": 9.0
+  },
+  "recall_by_quality": {
+    "digital": 1.0,
+    "scan_medio": 1.0,
+    "scan_ruim": 0.5
+  },
+  "review_reduction": 0.9,
+  "decision_rule": "Hipótese apoiada se Recall@K >= 0,90; a decisão de relevância permanece humana."
+}

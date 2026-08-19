@@ -1,0 +1,241 @@
+document_id,document_type,source,quality,ocr_confidence,text,is_relevant
+DOC-0001,aditivo,protocolo,scan_medio,0.82,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 231.000,00 com execução comprovada.",0
+DOC-0002,aditivo,sistema_legado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0003,relatorio,protocolo,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 256.000,00, sem alteração de escopo.",0
+DOC-0004,ata,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 440.000,00; faltam comprovantes de uma parcela.",0
+DOC-0005,oficio,lote_digitalizado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 305.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0006,aditivo,protocolo,scan_ruim,0.62,"Termo aditivo. Prorrogação de contrat0 de l1mpeza predial no valor de R$ 457.000,00, sem alteração de esc0po.",0
+DOC-0007,dispensa,sistema_legado,scan_ruim,0.62,"C0ntrato emergencial de tran5portc esc0lar. 0 Município dc Boa Esperança celebr0u contratação emcrgencial de transporte escolar com Rotas do Sabcr S.A., CNPJ 62.597.592/0001-37, no valor de R$ 590.000,00. O re1atório de fiscalização registra ausência dc comprovantes da exccução das rot4s. Prazo para resposta: 26/08/2026.",1
+DOC-0008,aditivo,sistema_legado,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 439.000,00, sem alteração de escopo.",0
+DOC-0009,relatorio,lote_digitalizado,scan_medio,0.82,"Term0 aditivo. Prorrogação de contrato de l1mpeza predial no va1or de R$ 335.000,00, sem alteração de escopo.",0
+DOC-0010,relatorio,protocolo,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 386.000,00, sem alteração de escopo.",0
+DOC-0011,oficio,lote_digitalizado,scan_medio,0.82,"Dispensa emergencialde ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 756.000,00; faltam comprovante5 de uma parcela.",0
+DOC-0012,contrato,sistema_legado,scan_medio,0.82,"Relatório de fisca1ização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 323.000,00 com execução comprovada.",0
+DOC-0013,oficio,sistema_legado,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 1.057.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0014,relatorio,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 575.000,00; faltam comprovantes de uma parcela.",0
+DOC-0015,contrato,sistema_legado,scan_ruim,0.62,"Contr4to de transporte escolar. Serviço regular de tran5porte escolar no valor de R$ 778.000,00. As rotas foram execut4das e comprovadas.",0
+DOC-0016,relatorio,sistema_legado,scan_medio,0.82,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 966.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0017,oficio,sistema_legado,scan_ruim,0.62,"At4 de reunião. Reunião sobre mobilidade urbana, tr4nsporte coletivo e planejamento orçamentário anual. C0ntato para retorno: analista17@exemplo.org. CPF sintét1co: 123.456.789-00.",0
+DOC-0018,ata,sistema_legado,scan_medio,0.82,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 467.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0019,relatorio,sistema_legado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 896.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0020,aditivo,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 145.000,00; faltam comprovantes de uma parcela.",0
+DOC-0021,oficio,lote_digitalizado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 522.000,00; faltam comprovantes de uma parcela.",0
+DOC-0022,oficio,sistema_legado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 763.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0023,aditivo,protocolo,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 349.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0024,relatorio,sistema_legado,scan_ruim,0.62,"C0ntrato de tecnologia. Licenciamento de software educac1onal no valor de R$ 325.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0025,aditivo,sistema_legado,scan_ruim,0.62,"Contrato de transp0rte escolar. Serviço regul4r detransporte cscolar no v4l0rde R$ 155.000,00. As r0tas foram executadas e comprovadas.",0
+DOC-0026,relatorio,sistema_legado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 208.000,00; faltam comprovantes de uma parcela.",0
+DOC-0027,contrato,protocolo,scan_medio,0.82,"Instrumento para condução de alunos em caráter urgente. Ajuste firmado com Expresso Estudantil Ltda., CNPJ 97.678.758/0001-91, para condução de estudantes da rede públ1ca. Montante: R$ 881.000,00. A contratação ocorreu por dispensa emergencial e não foram localizadas evidências de realização integral do serviço. O gestor dc Campo Verde deve esclarecer até 25/08/2026.",1
+DOC-0028,relatorio,protocolo,scan_medio,0.82,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0029,dispensa,sistema_legado,digital,0.99,"Instrumento para condução de alunos em caráter urgente. Ajuste firmado com Mobilidade Escolar Brasil Ltda., CNPJ 49.556.717/0001-64, para condução de estudantes da rede pública. Montante: R$ 913.000,00. A contratação ocorreu por dispensa emergencial e não foram localizadas evidências de realização integral do serviço. O gestor de Santa Luzia deve esclarecer até 22/08/2026.",1
+DOC-0030,contrato,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 935.000,00; faltam comprovantes de uma parcela.",0
+DOC-0031,relatorio,protocolo,scan_medio,0.82,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 305.000,00; faltam comprovantes de uma parcela.",0
+DOC-0032,ata,lote_digitalizado,scan_medio,0.82,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 1.051.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0033,ata,lote_digitalizado,scan_ruim,0.62,"4t4 de reunião. Reunião sobre mobil1d4de urbana, transporte coletivo eplanejamento orçamentário 4nual.",0
+DOC-0034,relatorio,sistema_legado,scan_medio,0.82,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 21/08/2026. Contato para rctorno: analista34@exemplo.org. CPF sintético: 123.456.789-00.,0
+DOC-0035,oficio,protocolo,scan_medio,0.82,"Contrato de tecnologia. Licenciamento de software educ4cional no valor de R$ 811.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0036,dispensa,lote_digitalizado,scan_medio,0.82,"Instrumento par4 condução de alunos em caráter urgente. Ajuste firmado com Expresso Estudantil Ltda., CNPJ 21.622.556/0001-17, para condução de estudantes da rede pública. Montante: R$ 627.000,00. A contratação ocorreu por dispensa emergencial e não foram localizadas evidências de realização integral do serviço. O ge5tor de Santa Luzia deve esclarecer até 27/08/2026.",1
+DOC-0037,aditivo,sistema_legado,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 154.000,00 com execução comprovada.",0
+DOC-0038,aditivo,lote_digitalizado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 402.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0039,oficio,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 211.000,00; faltam comprovantes de uma parcela.",0
+DOC-0040,ata,protocolo,scan_medio,0.82,"Relatório de fi5calização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 327.000,00 com execução comprovada.",0
+DOC-0041,ata,protocolo,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 21/08/2026.,0
+DOC-0042,aditivo,protocolo,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 26/08/2026.,0
+DOC-0043,oficio,protocolo,scan_medio,0.82,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0044,ata,lote_digitalizado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 930.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0045,relatorio,protocolo,scan_ruim,0.62,Ofício administrativo. Solicitação de informações 5obrc manutenção de escolas. Respostaprevista para 25/08/2026.,0
+DOC-0046,ata,sistema_legado,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 26/08/2026.,0
+DOC-0047,contrato,protocolo,scan_medio,0.82,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 280.000,00, sem alteração de escopo.",0
+DOC-0048,oficio,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 432.000,00; faltam comprovantes de uma parcela.",0
+DOC-0049,aditivo,protocolo,scan_medio,0.82,"Termo aditivo. Prorrogação de contrato de limpeza predia1 no valor de R$ 819.000,00, sem alteração de escopo.",0
+DOC-0050,contrato,lote_digitalizado,scan_ruim,0.62,"Termo aditivo. Prorr0gação decontrato de limpeza predial no v4lor de R$ 615.000,00, sem alteração de escopo.",0
+DOC-0051,relatorio,sistema_legado,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 320.000,00 com execução comprovada. Contato para retorno: analista51@exemplo.org. CPF sintético: 123.456.789-00.",0
+DOC-0052,relatorio,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 950.000,00; faltam comprovantes de uma parcela.",0
+DOC-0053,relatorio,protocolo,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0054,aditivo,lote_digitalizado,scan_medio,0.82,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0055,oficio,sistema_legado,scan_medio,0.82,"Contrato de merenda escolar. Aquisição de gêncros 4limentícios no valor de R$ 159.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0056,contrato,protocolo,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 994.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0057,aditivo,lote_digitalizado,scan_medio,0.82,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0058,dispensa,lote_digitalizado,scan_medio,0.82,"Instrumento para condução de alunos em caráter urgente. Ajuste firmado com Mobilidade Cscolar Brasil Ltda., CNPJ 71.657.900/0001-72, para condução de estudantes da rede pública. M0ntante: R$ 849.000,00. A contratação ocorreu por dispens4 emergencial e não foram localizad4s evidências de realização integral do serviço. Ogestor de Vila Nova deve esclarecer até 25/08/2026.",1
+DOC-0059,aditivo,sistema_legado,scan_medio,0.82,"Ata de reunião. Reunião sobre mobilidade urbana, transporte colet1vo e planejamento orçamentário anual.",0
+DOC-0060,contrato,sistema_legado,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 23/08/2026.,0
+DOC-0061,ata,lote_digitalizado,scan_medio,0.82,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 657.000,00, com aceite e nívcis dc serviço atendidos.",0
+DOC-0062,relatorio,protocolo,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 809.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0063,relatorio,protocolo,digital,0.99,"Contrato emergencial de transporte escolar. O Município de Rio Claro celebrou contratação emergencial de transporte escolar com Mobilidade Escolar Brasil Ltda., CNPJ 45.367.771/0001-93, no valor de R$ 656.000,00. O relatório de fiscalização registra ausência de comprovantes da execução das rotas. Prazo para resposta: 24/08/2026.",1
+DOC-0064,relatorio,protocolo,scan_ruim,0.62,"Termo aditivo. Prorrogação de contrato de limpeza predial no va1or de R$ 1.029.000,00, sem alteração de escopo.",0
+DOC-0065,relatorio,sistema_legado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0066,contrato,lote_digitalizado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 127.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0067,contrato,protocolo,scan_medio,0.82,"Contrato de transporte escolar. Serviço regular de transp0rte escolar no valor de R$ 421.000,00. As rotas foram executada5 e comprovadas.",0
+DOC-0068,ata,protocolo,scan_ruim,0.62,"Termo adit1vo. Prorrogação de contrato de limpeza prcdial no valor de R$ 171.000,00, sem 4lteração de escopo. Contato para retorn0: anali5ta68@exemp1o.org. CPF sintético: 123.456.789-00.",0
+DOC-0069,aditivo,protocolo,scan_ruim,0.62,"Termo aditivo. Prorrogação de c0ntrato de limpeza predial no valor de R$ 401.000,00, sem a1teração de escopo.",0
+DOC-0070,relatorio,protocolo,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 927.000,00, sem alteração de escopo.",0
+DOC-0071,contrato,protocolo,digital,0.99,"Contrato emergencial de transporte escolar. O Município de Campo Verde celebrou contratação emergencial de transporte escolar com Mobilidade Escolar Brasil Ltda., CNPJ 99.660.981/0001-50, no valor de R$ 883.000,00. O relatório de fiscalização registra ausência de comprovantes da execução das rotas. Prazo para resposta: 28/08/2026.",1
+DOC-0072,ata,lote_digitalizado,scan_medio,0.82,"Contrato de transportc escolar. Serviço regular de transporte escolar no valor de R$ 1.075.000,00. As rotas foram executadas e c0mprovadas.",0
+DOC-0073,aditivo,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 157.000,00; faltam comprovantes de uma parcela.",0
+DOC-0074,ata,sistema_legado,scan_medio,0.82,Ofício administrativo. Solicitação dc informações sobre manutenção de escolas. Respo5ta prevista para 25/08/2026.,0
+DOC-0075,aditivo,protocolo,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 21/08/2026.,0
+DOC-0076,aditivo,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 551.000,00; faltam comprovantes de uma parcela.",0
+DOC-0077,contrato,protocolo,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 125.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0078,oficio,lote_digitalizado,scan_medio,0.82,"Dispensa emergencial de ambulâncias. Contratação emergencia1 de ambulâncias no valor de R$ 331.000,00; faltam comprovantes de uma parcela.",0
+DOC-0079,aditivo,lote_digitalizado,scan_ruim,0.62,"Dispensa emergcncial de ambulância5. Contratação emergencial de ambulâncias n0 valor de R$ 377.000,00; faltam comprovantes de uma parcela.",0
+DOC-0080,oficio,sistema_legado,scan_ruim,0.62,"Dispensa emergencial de ambulâncias. Contr4tação emergencial de 4mbulâncias no valor de R$ 1.002.000,00; faltam comprovantcs de uma parcela.",0
+DOC-0081,ata,lote_digitalizado,scan_ruim,0.62,"Termo aditivo. Prorrogação de c0ntrato de limpeza predial no valorde R$ 899.000,00, sem alteração de escop0.",0
+DOC-0082,aditivo,protocolo,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0083,relatorio,sistema_legado,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 1.045.000,00, sem alteração de escopo.",0
+DOC-0084,relatorio,lote_digitalizado,scan_medio,0.82,"Contrato de tran5porte escolar. Serviço regular de transporte escolar no valor de R$ 639.000,00. As rotas foram executada5 e comprovadas.",0
+DOC-0085,oficio,lote_digitalizado,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 930.000,00, com aceite e níveis de serviço atendidos. Contato para retorno: analista85@exemplo.org. CPF sintético: 123.456.789-00.",0
+DOC-0086,oficio,sistema_legado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 341.000,00; faltam comprovantes de uma parcela.",0
+DOC-0087,ata,lote_digitalizado,scan_medio,0.82,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 843.000,00, sem alteração de e5copo.",0
+DOC-0088,relatorio,lote_digitalizado,scan_medio,0.82,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no v4lor de R$ 362.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0089,aditivo,sistema_legado,scan_medio,0.82,"Termo ad1tivo. Prorr0gaçã0 de contrato de limpeza predia1 no valor de R$ 986.000,00, sem alteração de escopo.",0
+DOC-0090,contrato,protocolo,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 20/08/2026.,0
+DOC-0091,relatorio,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 479.000,00; faltam comprovantes de uma parcela.",0
+DOC-0092,relatorio,lote_digitalizado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 657.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0093,contrato,lote_digitalizado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 999.000,00; faltam comprovantes de uma parcela.",0
+DOC-0094,aditivo,protocolo,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 28/08/2026.,0
+DOC-0095,ata,protocolo,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0096,contrato,protocolo,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 629.000,00 com execução comprovada.",0
+DOC-0097,contrato,lote_digitalizado,scan_medio,0.82,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 145.000,00. As rotas foram executadas e compr0vadas.",0
+DOC-0098,oficio,sistema_legado,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 791.000,00 com execução comprovada.",0
+DOC-0099,aditivo,protocolo,scan_medio,0.82,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 697.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0100,relatorio,protocolo,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 633.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0101,aditivo,lote_digitalizado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0102,relatorio,lote_digitalizado,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 147.000,00. As rotas foram executadas e comprovadas. Contato para retorno: analista102@exemplo.org. CPF sintético: 123.456.789-00.",0
+DOC-0103,relatorio,lote_digitalizado,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 26/08/2026.,0
+DOC-0104,relatorio,sistema_legado,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 20/08/2026.,0
+DOC-0105,ata,sistema_legado,scan_medio,0.82,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 1.033.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0106,contrato,protocolo,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 331.000,00 com execução comprovada.",0
+DOC-0107,ata,lote_digitalizado,scan_ruim,0.62,"Ata de reun1ão. Reunião s0bre mobilidade urbana, transporte coletivo c planejamento orçamentário anual.",0
+DOC-0108,relatorio,lote_digitalizado,scan_ruim,0.62,"Contrato de mercndaescolar. Aquisiçã0 de gêneros al1mentícios no valor de R$ 203.000,00, c0m entrega compr0vada e ace1te definitivo.",0
+DOC-0109,relatorio,protocolo,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 1.096.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0110,relatorio,protocolo,scan_ruim,0.62,"4ta de reuniã0. Reunião sobre mobilidadc urbana, transporte coletiv0 e pl4nejamento orçamentário anual.",0
+DOC-0111,contrato,protocolo,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 28/08/2026.,0
+DOC-0112,oficio,lote_digitalizado,scan_ruim,0.62,Ofício admin1strativo. Solicitaçãode informações sobre manutenção de escolas. Rcsp0sta prevista para 25/08/2026.,0
+DOC-0113,relatorio,lote_digitalizado,scan_medio,0.82,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 986.000,00, com aceite e níveis de serviç0 atendidos.",0
+DOC-0114,ata,lote_digitalizado,scan_ruim,0.62,"D1spen5a emergcncial de ambulâncias. Contrataçãoemergencial de ambulâncias no val0r de R$ 1.042.000,00; fa1t4m comprovantes de uma parcela.",0
+DOC-0115,relatorio,lote_digitalizado,scan_ruim,0.62,Ofício administrativo. Sol1citação de informações sobre manutenção de escolas. Respost4 prev1sta para 20/08/2026.,0
+DOC-0116,aditivo,protocolo,scan_medio,0.82,Ofício administrativo. Solicitação de inform4ções sobre manutenção de escolas. Resposta prevista para 20/08/2026.,0
+DOC-0117,oficio,lote_digitalizado,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 211.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0118,contrato,protocolo,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 628.000,00, sem alteração de escopo.",0
+DOC-0119,ata,sistema_legado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 919.000,00; faltam comprovantes de uma parcela. Contato para retorno: analista119@exemplo.org. CPF sintético: 123.456.789-00.",0
+DOC-0120,contrato,protocolo,scan_medio,0.82,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 523.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0121,aditivo,protocolo,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 190.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0122,aditivo,protocolo,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 688.000,00 com execução comprovada.",0
+DOC-0123,relatorio,lote_digitalizado,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 123.000,00, sem alteração de escopo.",0
+DOC-0124,aditivo,sistema_legado,scan_medio,0.82,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 350.000,00; faltam comprovantes de uma parcela.",0
+DOC-0125,contrato,sistema_legado,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 271.000,00 com execução comprovada.",0
+DOC-0126,ata,lote_digitalizado,scan_ruim,0.62,"Relatório de fiscalização. Fiscalização detransporte escolar ident1ficou atraso pontual; contrato de R$ 127.000,00 c0m execução comprovada.",0
+DOC-0127,contrato,protocolo,scan_ruim,0.62,"Contrato de merenda escolar. Aquisição de gênerosalimentício5 n0 valor de R$ 953.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0128,oficio,sistema_legado,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 23/08/2026.,0
+DOC-0129,aditivo,lote_digitalizado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 354.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0130,relatorio,protocolo,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 972.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0131,contrato,lote_digitalizado,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 23/08/2026.,0
+DOC-0132,relatorio,lote_digitalizado,scan_medio,0.82,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual;contrato de R$ 609.000,00 com execução comprovada.",0
+DOC-0133,ata,sistema_legado,scan_medio,0.82,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor dc R$ 252.000,00; faltam comprovantes de uma parcel4.",0
+DOC-0134,ata,protocolo,scan_medio,0.82,"Contrat0 de transporte escolar. Serviço regular detransporte escolar no valor de R$ 580.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0135,relatorio,lote_digitalizado,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 222.000,00 com execução comprovada.",0
+DOC-0136,relatorio,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 1.043.000,00; faltam comprovantes de uma parcela. Contato para retorno: analista136@exemplo.org. CPF sintético: 123.456.789-00.",0
+DOC-0137,oficio,sistema_legado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 589.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0138,oficio,sistema_legado,scan_medio,0.82,"Contrato de tccnologia. Licenciamento de software educacional no valor de R$ 1.052.000,00, com aceite e níveis de serviço 4tend1dos.",0
+DOC-0139,ata,protocolo,scan_medio,0.82,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 377.000,00, sem alteração de escopo.",0
+DOC-0140,oficio,lote_digitalizado,scan_medio,0.82,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 327.000,00; faltam comprovantes de uma parcela.",0
+DOC-0141,relatorio,sistema_legado,scan_medio,0.82,"C0ntrato de tecnologia. Licenciamento de software educacional no va1or de R$ 470.000,00, com aceite e níveis de serviço 4tendidos.",0
+DOC-0142,aditivo,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 611.000,00; faltam comprovantes de uma parcela.",0
+DOC-0143,ata,lote_digitalizado,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 234.000,00, sem alteração de escopo.",0
+DOC-0144,contrato,sistema_legado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 704.000,00; faltam comprovantes de uma parcela.",0
+DOC-0145,ata,lote_digitalizado,scan_ruim,0.62,"Dispensa cmergcncial de ambulânc1as. Contrataçã0 emergencial de ambulâncias no valor de R$ 530.000,00; faltam compr0vantes de uma parcela.",0
+DOC-0146,aditivo,protocolo,scan_ruim,0.62,"Re1atório de fiscalização. F1scalização dc transporte escolar identificou atr4so pontual; contrato de R$ 1.040.000,00 com execução comprovada.",0
+DOC-0147,relatorio,sistema_legado,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 373.000,00, sem alteração de escopo.",0
+DOC-0148,aditivo,protocolo,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 957.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0149,aditivo,protocolo,scan_ruim,0.62,"Termo aditivo. Prorrogação de contrato de limpez4 predial no valor de R$ 779.000,00, 5emalteração de escopo.",0
+DOC-0150,ata,protocolo,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 821.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0151,relatorio,lote_digitalizado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0152,relatorio,lote_digitalizado,scan_medio,0.82,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 336.000,00, sem alteração de escopo.",0
+DOC-0153,oficio,lote_digitalizado,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 174.000,00. As rotas foram executadas e comprovadas. Contato para retorno: analista153@exemplo.org. CPF sintético: 123.456.789-00.",0
+DOC-0154,ata,protocolo,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 28/08/2026.,0
+DOC-0155,contrato,sistema_legado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 869.000,00; faltam comprovantes de uma parcela.",0
+DOC-0156,relatorio,sistema_legado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0157,relatorio,protocolo,scan_ruim,0.62,Ofíci0 admini5trativo. Solicitaçãode informações sobre manutenção de escolas. Resp0sta prevista para 28/08/2026.,0
+DOC-0158,ata,sistema_legado,scan_medio,0.82,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 27/08/2026.,0
+DOC-0159,aditivo,protocolo,scan_ruim,0.62,"Contrato de tecnologia. Licenciament0 de softw4re educacional no val0r de R$ 565.000,00, com aceite e nívei5 de serviço atendid0s.",0
+DOC-0160,contrato,protocolo,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 784.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0161,relatorio,lote_digitalizado,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 26/08/2026.,0
+DOC-0162,ata,lote_digitalizado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 403.000,00; faltam comprovantes de uma parcela.",0
+DOC-0163,contrato,sistema_legado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 953.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0164,relatorio,lote_digitalizado,scan_ruim,0.62,"Instrumento p4ra condução de alunos em caráter urgente. Ajustc firm4do com Mobilidade Cscolar Brasil 1tda., CNPJ 93.271.100/0001-17, p4ra condução de estudantes da rede pública. Montante: R$ 699.000,00. A contratação ocorreu por dispen5a emergencial e não f0ram l0caliz4das evidências de real1zação integral do 5erviç0. O gest0r de Campo Verde dcve esclarecer até 27/08/2026.",1
+DOC-0165,oficio,protocolo,scan_medio,0.82,"Contrato de tecnologia. L1cenciamento de software educacional no valor dc R$ 951.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0166,ata,sistema_legado,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 633.000,00 com execução comprovada.",0
+DOC-0167,oficio,lote_digitalizado,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 180.000,00 com execução comprovada.",0
+DOC-0168,ata,protocolo,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 713.000,00; faltam comprovantes de uma parcela.",0
+DOC-0169,aditivo,sistema_legado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0170,aditivo,lote_digitalizado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual. Contato para retorno: analista170@exemplo.org. CPF sintético: 123.456.789-00.",0
+DOC-0171,ata,sistema_legado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 955.000,00; faltam comprovantes de uma parcela.",0
+DOC-0172,relatorio,lote_digitalizado,scan_medio,0.82,Ofício adm1nistrativo. Solicitação de informações sobre manutenção de e5colas. Resposta prevista para 23/08/2026.,0
+DOC-0173,relatorio,lote_digitalizado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0174,relatorio,protocolo,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 920.000,00 com execução comprovada.",0
+DOC-0175,contrato,lote_digitalizado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 167.000,00; faltam comprovantes de uma parcela.",0
+DOC-0176,contrato,protocolo,scan_medio,0.82,"Contr4to de tecnologia. Licenciamento de software educacional no valor de R$ 239.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0177,relatorio,protocolo,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 871.000,00 com execução comprovada.",0
+DOC-0178,relatorio,protocolo,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 356.000,00 com execução comprovada.",0
+DOC-0179,oficio,protocolo,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0180,contrato,lote_digitalizado,scan_medio,0.82,"Contrato de tecno1ogia. Licenciamento de software educacional no valor de R$ 137.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0181,aditivo,protocolo,scan_ruim,0.62,"Contrato de merenda escolar. Aquis1ção de gêneros 4limentícios no v4lor de R$ 420.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0182,ata,lote_digitalizado,scan_medio,0.82,"Dispensa emergenc1al de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 424.000,00; faltam comprovantes de uma parcela.",0
+DOC-0183,relatorio,sistema_legado,scan_ruim,0.62,"D15pensa emergencial de 4mbulâncias. Contratação emergencial dc 4mbulânciasno valor de R$ 477.000,00; faltam c0mprovantes de uma parcela.",0
+DOC-0184,contrato,lote_digitalizado,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 20/08/2026.,0
+DOC-0185,relatorio,sistema_legado,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 958.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0186,aditivo,sistema_legado,scan_medio,0.82,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 185.000,00, sem alteração de escopo.",0
+DOC-0187,ata,protocolo,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 174.000,00, com aceite e níveis de serviço atendidos. Contato para retorno: analista187@exemplo.org. CPF sintético: 123.456.789-00.",0
+DOC-0188,aditivo,protocolo,scan_medio,0.82,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 555.000,00, sem alteração de cscopo.",0
+DOC-0189,relatorio,lote_digitalizado,digital,0.99,"Contrato emergencial de transporte escolar. O Município de Vila Nova celebrou contratação emergencial de transporte escolar com Rotas do Saber S.A., CNPJ 17.198.464/0001-70, no valor de R$ 586.000,00. O relatório de fiscalização registra ausência de comprovantes da execução das rotas. Prazo para resposta: 22/08/2026.",1
+DOC-0190,dispensa,sistema_legado,digital,0.99,"Contrato emergencial de transporte escolar. O Município de Vila Nova celebrou contratação emergencial de transporte escolar com Rotas do Saber S.A., CNPJ 90.839.513/0001-41, no valor de R$ 620.000,00. O relatório de fiscalização registra ausência de comprovantes da execução das rotas. Prazo para resposta: 20/08/2026.",1
+DOC-0191,ata,protocolo,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 911.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0192,aditivo,protocolo,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 1.011.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0193,contrato,sistema_legado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0194,oficio,sistema_legado,scan_medio,0.82,"Contrat0 de transporte escolar. Serviço regular de transporte escolar no valor de R$ 453.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0195,relatorio,protocolo,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 235.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0196,aditivo,sistema_legado,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 1.061.000,00, sem alteração de escopo.",0
+DOC-0197,aditivo,protocolo,scan_medio,0.82,"Contr4to de tecnologia. Licenciamento de software educacional no valor de R$ 1.064.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0198,relatorio,sistema_legado,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 640.000,00, sem alteração de escopo.",0
+DOC-0199,contrato,lote_digitalizado,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 20/08/2026.,0
+DOC-0200,relatorio,protocolo,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0201,relatorio,sistema_legado,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 456.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0202,ata,lote_digitalizado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 456.000,00; faltam comprovantes de uma parcela.",0
+DOC-0203,oficio,lote_digitalizado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 951.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0204,aditivo,lote_digitalizado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual. Contato para retorno: analista204@exemplo.org. CPF sintético: 123.456.789-00.",0
+DOC-0205,contrato,sistema_legado,scan_ruim,0.62,"Relatório de fiscalização. Fiscalização de transp0rte esco1ar identificou atraso pontu41; contrato de R$ 199.000,00 com cxecução comprovada.",0
+DOC-0206,oficio,lote_digitalizado,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 442.000,00 com execução comprovada.",0
+DOC-0207,oficio,protocolo,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 223.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0208,aditivo,lote_digitalizado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0209,aditivo,protocolo,scan_medio,0.82,"Contrato de tecnologia. Licenciamento de software educacionalno valor de R$ 714.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0210,aditivo,protocolo,scan_medio,0.82,"Relatór1o de fiscalização. Fisca1ização de transp0rte escolar identificou atraso pontual; contr4to de R$ 355.000,00 com execução comprovada.",0
+DOC-0211,aditivo,protocolo,scan_ruim,0.62,"Termo aditivo. Prorr0gação de contrato de limpeza predial no valor de R$ 467.000,00, sem alteraçã0 dc esc0po.",0
+DOC-0212,contrato,lote_digitalizado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0213,ata,sistema_legado,scan_ruim,0.62,"Dispcnsa emergencial deambu1âncias. Contratação emergencial de ambulânc1as no valor de R$ 364.000,00; faltam comprovantesde uma parcel4.",0
+DOC-0214,ata,protocolo,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0215,aditivo,lote_digitalizado,scan_medio,0.82,"Contrato de tecnologia. Licenciamento de software educaciona1 no valor de R$ 544.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0216,oficio,lote_digitalizado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0217,contrato,protocolo,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 997.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0218,relatorio,protocolo,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 870.000,00 com execução comprovada.",0
+DOC-0219,ata,sistema_legado,digital,0.99,"Contrato de merenda escolar. Aquisição de gêneros alimentícios no valor de R$ 552.000,00, com entrega comprovada e aceite definitivo.",0
+DOC-0220,oficio,lote_digitalizado,scan_ruim,0.62,"C0ntrato de transporte escolar. Serviço regu1ar de transporte escolar no val0r de R$ 258.000,00. As rotas foram exccutad4s e comprovadas.",0
+DOC-0221,ata,protocolo,scan_ruim,0.62,"Ata de reunião. Reunião sobre mobi1idade urbana, transporte colctivo e planejamentoorçamentário anual. Contato para retorno: analista221@exemplo.org. CPF sintétic0: 123.456.789-00.",0
+DOC-0222,aditivo,lote_digitalizado,scan_medio,0.82,"Relatório de f1scalização. Fiscalização de transporte escolar identificouatraso pontual; contrato de R$ 747.000,00 com execução comprovada.",0
+DOC-0223,relatorio,sistema_legado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0224,contrato,lote_digitalizado,scan_medio,0.82,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prcvist4 para 26/08/2026.,0
+DOC-0225,ata,lote_digitalizado,scan_ruim,0.62,Ofício administrativo. 501icitação de informações sobre manutenção de escolas. Resposta prevista para 21/08/2026.,0
+DOC-0226,oficio,protocolo,scan_medio,0.82,"Ata de reunião. Reunião sobre mobilidade urbana, tr4nsporte coletivo e planejamento orçamentário anual.",0
+DOC-0227,ata,protocolo,scan_medio,0.82,"Relatório dc fiscalização. Fiscaliz4ção de tr4nsportc esc0lar identificou atraso pontual; contrato de R$ 320.000,00 com execução comprovada.",0
+DOC-0228,ata,sistema_legado,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 350.000,00, sem alteração de escopo.",0
+DOC-0229,relatorio,lote_digitalizado,digital,0.99,"Ata de reunião. Reunião sobre mobilidade urbana, transporte coletivo e planejamento orçamentário anual.",0
+DOC-0230,ata,sistema_legado,scan_ruim,0.62,"Di5pensa emergcncia1 de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 673.000,00; faltam comprovantes de uma parcela.",0
+DOC-0231,contrato,protocolo,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 526.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0232,aditivo,lote_digitalizado,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 473.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0233,ata,lote_digitalizado,digital,0.99,"Dispensa emergencial de ambulâncias. Contratação emergencial de ambulâncias no valor de R$ 373.000,00; faltam comprovantes de uma parcela.",0
+DOC-0234,oficio,protocolo,digital,0.99,"Contrato de transporte escolar. Serviço regular de transporte escolar no valor de R$ 120.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0235,aditivo,lote_digitalizado,digital,0.99,"Termo aditivo. Prorrogação de contrato de limpeza predial no valor de R$ 367.000,00, sem alteração de escopo.",0
+DOC-0236,relatorio,sistema_legado,digital,0.99,"Relatório de fiscalização. Fiscalização de transporte escolar identificou atraso pontual; contrato de R$ 192.000,00 com execução comprovada.",0
+DOC-0237,relatorio,sistema_legado,digital,0.99,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 320.000,00, com aceite e níveis de serviço atendidos.",0
+DOC-0238,oficio,sistema_legado,digital,0.99,Ofício administrativo. Solicitação de informações sobre manutenção de escolas. Resposta prevista para 24/08/2026. Contato para retorno: analista238@exemplo.org. CPF sintético: 123.456.789-00.,0
+DOC-0239,oficio,sistema_legado,scan_ruim,0.62,"Contrato de transporte escolar. Serviço regular de transporte escolar no va1or de R$ 877.000,00. As rotas foram executadas e comprovadas.",0
+DOC-0240,aditivo,protocolo,scan_medio,0.82,"Contrato de tecnologia. Licenciamento de software educacional no valor de R$ 374.000,00, com aceite e níveis de serviço atendido5.",0
